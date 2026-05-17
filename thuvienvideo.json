@@ -1,61 +1,7 @@
 {
   "bai_hoc_co_ban": {
     "name": "1. Bài học cơ bản",
-    "subfolders": [
-      "phan_1",
-      "phan_2"
-    ],
-    "videos": [
-      {
-        "name": "Giới thiệu Plugin",
-        "link": "https://youtu.be/test1",
-        "img": "https://via.placeholder.com/150/0000FF/808080 ?Text=Demo1"
-      }
-    ]
-  },
-  "phan_1": {
-    "name": "Phần 1: Cài đặt",
     "subfolders": [],
-    "videos": [
-      {
-        "name": "Cách cài đặt",
-        "link": "https://youtu.be/test2",
-        "img": ""
-      }
-    ]
-  },
-  "phan_2": {
-    "name": "Phần 2: Sử dụng",
-    "subfolders": [
-      "phan_2_1"
-    ],
     "videos": []
-  },
-  "phan_2_1": {
-    "name": "Công cụ cơ bản",
-    "subfolders": [],
-    "videos": [
-      {
-        "name": "Sử dụng chuột",
-        "link": "https://youtu.be/test3",
-        "img": ""
-      },
-      {
-        "name": "Phím tắt",
-        "link": "https://youtu.be/test4",
-        "img": ""
-      }
-    ]
-  },
-  "tu_quan_ao": {
-    "name": "2. Tủ Quần Áo",
-    "subfolders": [],
-    "videos": [
-      {
-        "name": "Vẽ tủ 3 cánh",
-        "link": "https://youtu.be/test5",
-        "img": ""
-      }
-    ]
   }
 }
